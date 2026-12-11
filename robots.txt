@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://masterfinanciamentos.com/sitemap.xml
+Sitemap: https://masterassessoriaimobiliaria.com/sitemap.xml
